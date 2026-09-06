@@ -14,6 +14,8 @@ Kalium helps Linux users run **Mod Organizer 2** through **Steam Proton**:
 
 ---
 
+**Before running Kalium, make a folder where you want the install to be placed, or make a new folder when asked to browse where you want MO2 to be installed by clicking the folder with the `+` icon**
+
 ## 2. Installation
 
 ### AppImage
