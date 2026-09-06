@@ -84,11 +84,31 @@ A game gets backpatch support when it fits the existing abstraction reliably. If
 
 ## Updates
 
-### How does version check work?
-Kalium queries  
-`https://api.github.com/repos/bobbycomet/Kalium/releases/latest`  
-and prefers a `Kalium-*-x86_64.AppImage` asset (same pattern as  
-`…/releases/download/v1.0.0/Kalium-1.0.0-x86_64.AppImage`).
+### How does version checking work?
+
+Kalium checks the latest GitHub release:
+
+`https://api.github.com/repos/bobbycomet/Kalium/releases/latest`
+
+It looks for a release asset matching:
+
+`Kalium-*-x86_64.AppImage`
+
+For example:
+
+`Kalium-1.0.0-x86_64.AppImage`
+
+The release download follows the corresponding GitHub release path:
+
+`.../releases/download/v1.0.0/Kalium-1.0.0-x86_64.AppImage`
+
+### Can Kalium update automatically?
+
+Yes, but for automated updates, **[Griffin Updater](https://github.com/bobbycomet/GriffinUpdater?utm_source=chatgpt.com)** is the recommended solution.
+
+Griffin Updater handles updates through systemd and lets you configure its update timers. This provides scheduled, unattended updating without requiring Kalium to implement and maintain its own background update service.
+
+Kalium's built-in version check is primarily for detecting available releases, while Griffin Updater is the better choice when you want updates to happen automatically.
 
 ---
 
