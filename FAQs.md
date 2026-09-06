@@ -63,6 +63,8 @@ strings "/path/to/depot_489833/SkyrimSE.exe" | grep -E '^1\.[56]\.'
 ```
 You want the target version, **not** `1.7.99.0`.
 
+Games & versions supported in 1.1.0+
+
 |Game | Version IDs|
 |-----|------|
 |Skyrim SE | 1.6.1170, 1.6.1130, 1.6.640, 1.5.97|
