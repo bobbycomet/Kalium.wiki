@@ -63,8 +63,20 @@ strings "/path/to/depot_489833/SkyrimSE.exe" | grep -E '^1\.[56]\.'
 ```
 You want the target version, **not** `1.7.99.0`.
 
+|Game | Version IDs|
+|-----|------|
+|Skyrim SE | 1.6.1170, 1.6.1130, 1.6.640, 1.5.97|
+|Fallout 4 | 1.10.163 (pre–Next-Gen), 1.10.984, 1.11.191|
+|Starfield | 1.7.23, 1.7.33, 1.11.33, 1.12.30|
+|Cyberpunk 2077 | 2.12 … 2.00, 1.63, 1.52|
+|The Witcher 3 | 1.32, 1.31, 4.00–4.04, 1.32-goty|
+
+
 ### Browse dialog hides `.steam`
 Current Kalium folder pickers show hidden directories. Update to a recent build if yours does not.
+
+### Why is my game not available in backpatch?
+A game gets backpatch support when it fits the existing abstraction reliably. If supporting it requires changing the abstraction, I stop and design that properly first. Some games need more environment validation than others, and some introduce new edge cases. To make a whole subsystem for a single game just makes it work is a nightmare to keep adding and maintaining it. Check to see if there are already tools or mods that already backpatch your game.
 
 ---
 
