@@ -24,6 +24,8 @@ Kalium fully supports the following games. These are the games that can be run v
 | Baldur's Gate 3             | 1086940 | Excellent mod support |
 
 >**NOTE:** Mod support means what MO2 controls, not what Kalium sets up. Kalium only sets up the environment and changes a few INI settings.
+>
+>Kalium will have a future feature to detect other games that MO2 handles, but the scope is low for now for targeted testing. 
 
 ### Heroic Launcher Games (GOG / Epic) Beta feature
 Kalium also supports the following games when installed through **Heroic Games Launcher** (GOG or Epic):
