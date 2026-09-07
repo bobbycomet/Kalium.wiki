@@ -1,5 +1,7 @@
 # Kalium 1.1.0 Beta
 
+The majority of the CLI is also available in the GUI.
+
 ---
 
 ## Quick Start — AppImage
