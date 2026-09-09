@@ -90,6 +90,18 @@ Kalium follows this exact sequence:
   → Temporarily disable your antivirus, or run from a different account.
 
 ### Frequently Asked Questions
+
+**Q: How do I check my game's version?**
+
+A: Open the terminal, either cd to the game's location, or if supported, open your file manager to the game, right-click, choose open terminal here, and run this command:
+
+```
+strings SkyrimSE.exe | grep -E '^[0-9]\.[0-9]\.[0-9]+\.[0-9]'
+```
+Output should be: `1.6.1170.0` or whatever version you backpatched to.
+
+Change the .exe to your actual game's exe.
+
 **Q: Can I backpatch other games?**  
 A: Yes, Kalium supports Fallout 4, Starfield, Cyberpunk 2077, and The Witcher 3 using the same workflow (different targets).
 
