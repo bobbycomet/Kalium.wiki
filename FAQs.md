@@ -82,6 +82,16 @@ A game gets backpatch support when it fits the existing abstraction reliably. If
 
 ---
 
+## How Accurate is the standalone LOOT when run in the environment?
+
+LOOT compatibility:
+
+LOOT integration is functional, not merely launch-compatible. Kalium installs portable LOOT and registers it as an MO2 custom executable. When launched from MO2, LOOT operates against the MO2/USVFS environment and writes the resulting load order to the active profile's profile/plugins.txt, which MO2 then uses for the active plugin order.
+
+Kalium installs and registers portable LOOT 0.29.2 as an MO2 custom executable. LOOT operates against MO2's virtualized environment through Proton/USVFS, including sorting and persistence of the resulting load order. Testing against Windows installations shows highly comparable sorting behavior, with observed differences consistent with LOOT's normal ordering variability rather than a Linux-specific failure.
+
+---
+
 ## Updates
 
 ### How does version checking work?
