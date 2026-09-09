@@ -92,6 +92,40 @@ Kalium installs and registers portable LOOT 0.29.2 as an MO2 custom executable. 
 
 ---
 
+## My Nexus: download froze / gave a warning but installed anyway
+
+### Download froze
+
+If an MO2 Nexus download appears to freeze, especially with smaller files, this can be caused by an MO2 NXM handling issue.
+
+Try the following:
+
+1. Right-click the download in MO2.
+2. Select **Pause**.
+3. Wait about 5 seconds.
+4. Right-click the download select **Resume**.
+
+This will usually allow the download to continue. You may need to repeat the pause/resume cycle more than once.
+
+This behavior occurs within MO2's NXM download handling. **Kalium does not control or modify MO2's download system.**
+
+### Download gave a warning, but installed anyway
+
+Some mods may currently produce installation or runtime warnings when used with Skyrim **1.7.99 / 1.7.104** environments.
+
+Known examples include:
+
+- **Legacy of the Dragonborn (LOTD)**
+- **Skyland AIO**
+
+In affected cases, the mod may still install successfully despite the warning. Some installation issues appear to be related to MO2/NXM behavior rather than Kalium.
+
+If an affected mod does not install or behaves incorrectly, **re-downloading the mod from Nexus** can resolve some installation problems.
+
+Kalium does not modify downloaded mod archives, alter their contents, or replace MO2's mod-installation behavior. The mod is downloaded and installed through the normal MO2/NXM workflow.
+
+---
+
 ## Updates
 
 ### How does version checking work?
