@@ -18,6 +18,18 @@ Kalium helps Linux users run **Mod Organizer 2** through **Steam Proton**:
 
 ## 2. Installation
 
+> **IMPORTANT!** If you choose a Proton version, **STICK WITH THAT PROTON!**
+>
+>Once an MO2 instance has been configured, do not change the Proton version assigned to that MO2 shortcut in Steam (for example, changing GE-Proton 10-25 to GE-Proton 10-28).
+>
+>Kalium configures NXM handling and the MO2 environment for the Proton configuration selected during setup. Changing Proton versions manually through Steam can leave stale NXM registration and prefix configuration associated with the previous Proton environment.
+>
+>This can cause NXM links to stop working or become associated with the wrong Proton environment. In some cases, MO2 may need to be cold->started before NXM handling works again, and a badly mismatched instance may require Kalium to repair or recreate its configuration.
+>
+>If you need to change Proton versions, use Kalium's Proton/instance management with the setup existing feature rather than changing the Proton version directly in Steam.
+>
+>TL;DR: Pick your Proton during setup and leave it alone unless Kalium is handling the change.
+
 ### AppImage
 1. Open [Releases](https://github.com/bobbycomet/Kalium/releases).  
 2. Download `Kalium's AppImage`.  
