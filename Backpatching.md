@@ -93,14 +93,25 @@ Kalium follows this exact sequence:
 
 **Q: How do I check my game's version?**
 
-A: Open the terminal, either cd to the game's location, or if supported, open your file manager to the game, right-click, choose open terminal here, and run this command:
+**A:** Open a terminal in your game's installation directory. You can either `cd` to the game's location or, if supported by your file manager, open the game folder, right-click, and choose **Open in Terminal**.
+
+Then run:
 
 ```
 strings SkyrimSE.exe | grep -E '^[0-9]\.[0-9]\.[0-9]+\.[0-9]'
 ```
-Output should be: `1.6.1170.0` or whatever version you backpatched to.
 
-Change the .exe to your actual game's exe.
+The output should look like:
+
+```
+1.6.1170.0
+```
+
+or whatever version you have backpatched the game to.
+
+Replace `SkyrimSE.exe` with the executable for your game.
+
+> **NOTE:** You may see additional version numbers, such as `2.6.6` for SKSE. This can happen when MO2 is open because MO2 can read the SKSE version through the **USVFS virtual filesystem**. This does not mean that the game itself has multiple versions.
 
 **Q: Can I backpatch other games?**  
 A: Yes, Kalium supports Fallout 4, Starfield, Cyberpunk 2077, and The Witcher 3 using the same workflow (different targets).
