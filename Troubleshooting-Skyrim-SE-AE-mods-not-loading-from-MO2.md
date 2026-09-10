@@ -37,6 +37,8 @@
 
 ### Diagnostic Commands
 
+You can right-click and copy the appimage location to get the /path/to/Kalium.AppImage
+
 **Check current USVFS + instance status**
 ```bash
 /path/to/Kalium.AppImage list-mo2
