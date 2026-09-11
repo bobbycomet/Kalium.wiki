@@ -8,7 +8,11 @@
 ### Root Causes
 1. **USVFS version** – Stock USVFS 0.5.6.x is broken on Wine/Proton 10.20+. Update to **0.5.7.2**.
 2. **Secondary drive/first-run mount issue** – Proton has not fully initialized the pressure-vessel mounts for the secondary library. A one-time vanilla launch of the real game is often required before MO2’s USVFS can see the game folder correctly.
-3. Leftover wineserver/SkyrimSE.exe processes preventing clean injection.
+3. Leftover wineserver/SkyrimSE.exe processes are preventing clean injection.
+4. Skyrim's EXE `gamepath=` is set to `gamePath=@ByteArray(Z:\\path\\to\\SteamLibrary\\steamapps\\common\\Skyrim Special Edition)` in MO2's ini file. If this happens, set it to `gamePath=@ByteArray(Z:/path/to/SteamLibrary/steamapps/common/Skyrim Special Edition)`
+5. You have a different Proton on Skyrim than you do on MO2, e.g., Skyrim on Proton 9.0.4, MO2 on GE-Proton 10-25. They must match. MO2 is locked to the Proton you chose when building the instance, and changing that in Steam makes it think it is running two versions of Proton. Make Skyrim Match MO2.
+
+> **NOTE** If you use SKSE, you may also need to fix the path in the ini file. The helper should fix it automatically, but it may miss it. Always double-check.
 
 ---
 
@@ -52,7 +56,7 @@ grep -E 'gameName|gamePath' /path/to/MO2/ModOrganizer.ini
 
 **Check real game Data folder is clean** (should only contain base + CC files)
 ```bash
-ls "/mnt/sdb1/SteamLibrary/steamapps/common/Skyrim Special Edition/Data/" | head -30
+ls "/path/to/SteamLibrary/steamapps/common/Skyrim Special Edition/Data/" | head -30
 ```
 
 **Inspect executable entries**
