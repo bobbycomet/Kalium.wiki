@@ -1,0 +1,113 @@
+# Skyrim 1.7.104 Tested Mod Compatibility
+
+This page tracks Skyrim Special Edition/Anniversary Edition mods that I have personally tested with Skyrim 1.7.104 through Kalium and MO2.
+
+This is a personal compatibility list, not a guarantee that every mod will work in every load order.
+
+> **NOTE:** Leann Wolf's better shaped weapons, Skyrim Flora Overhaul, Realistic Children, KS Hairdos, and ELFX caused infinite loading screens, even with their respective patches enabled when trying to exit from interiors to exteriors. Skyrim Flora Overhaul was the biggest offender. 
+>
+> Skyland AIO may get corrupted with mod manager download. The nest way to make it work is to download the zip and import the mod to MO2's install feature.
+
+- Obsidian Weathers - TrueStorms Merged Compatibility SSE
+- True Storms Special Edition - Thunder Rain and Weather Redone
+- Obsidian Weathers and Seasons
+- Community Shaders - Lite
+- Elle's Infinate Money
+- Children of the Pariah - An Orc NPC Overhaul
+- The Paarthurnax Dilemma
+- LC_Build Your Noble House
+- Clockwork (SSE)
+- Hvergelmir's Aesthetics - Beards
+- Children of the Hist - An Argonian NPC Overhaul
+- RS Children Overhaul
+- Pandorable's NPCs -  Sovngarde
+- Pandorable's NPCs - Males 3
+- Pandorable's NPCs - Males 2
+- Pandorable's NPCs - Males
+- Pandorable's NPCs - Dragonborn
+- PAN_NPCs -  Dawnguard - USSEP
+- Pandorable's NPCs
+- Bijin Warmaidens SE
+- Bijin NPCs SE
+- Bijin Wives SE
+- Stunning Statues of Skyrim
+- Project ja- Kha'jay
+- Immersive Weapons
+- Immersive Armors
+- Bijin Skin - UNP
+- Tempered Skins for Males - Dressed Version
+- UNP Female Body Renewal
+- Realistic Water Two SE
+- Glorious Doors of Skyrim (GDOS)
+- JK's Skyrim Patch Collection
+- JK's Bits and Pieces
+- Stendarr Rising - The Hall of the Vigilant Rebuild
+- JK's Riverfall Cottage
+- JK's Markarth Outskirts
+- JK's Riften Outskirts
+- JK's Whiterun Outskirts
+- JK's Windhelm Outskirts
+- JK's Solitude Outskirts
+- JK's Warmaiden's
+- JK's The Bannered Mare
+- JK's New Gnisis Cornerclub
+- JK's Palace of the Kings
+- JK's The Bee and Barb
+- JK's Elgrim's Elixirs
+- JK's The Pawned Prawn
+- JK's The Ragged Flagon
+- JK's Mistveil Keep
+- JK's The Temple of Mara
+- JK's Silver- Blood Inn
+- JK's Arnleif and Sons Trading Company
+- JK's The Hag's Cure
+- JK's Understone Keep
+- JK's Riverwood Trader
+- JK's Temple of Dibella
+- JK's Temple of Kynareth
+- JK's Temple of the Divines
+- JK's Rift Retreat
+- JK's Temple of Talos
+- JK's Haelga's Bunkhouse
+- JK's Jorrvaskr
+- JK's Septimus Signus's Outpost
+- JK's Sinderion's Field Laboratory
+- JK's Castle Dour
+- JK's The Bards College
+- JK's Fort Dawnguard
+- JK's Nightingale Hall
+- JK's Thieves Guild HQ
+- JK's Castle Volkihar
+- JK's Tel Mithryn
+- JK's Sadri's Used Wares
+- JK's White Phial
+- JK's Candlehearth Hall
+- JK's Blue Palace
+- JK's Radiant Raiment
+- JK's The Winking Skeever
+- JK's Sleeping Giant Inn
+- JK's The Drunken Huntsman
+- JK's Arcadia's Cauldron
+- JK's Dragonsreach
+- JK's Belethor's General Goods
+- JK's Skyrim
+- Khajiit Has Wares
+- Security Overhaul SKSE - Lock Variations
+- Weapons Armor Clothing and Clutter Fixes
+- JS Shrines of the Divines SE
+- Skyland AIO
+- Static Mesh improvement Mod - SMIM - Quality Addon
+- Static Mesh Improvement Mod
+- Wintersun - Faiths of Skyrim
+- Easy Lockpicking
+- Alternate Start - Live Another Life - SSE
+- Stats Editor MCM Menu
+- MCM Helper
+- Dear Diary - Paper SkyUI Menus Replacer SE
+- SkyUI
+- SSE Display Tweaks
+- powerofthree's Tweaks
+- EngineFixes
+- Address Library for SKSE Plugins
+- Skyrim Script Extender (SKSE64)
+- Unofficial Skyrim Special Edition Patch - USSEP
